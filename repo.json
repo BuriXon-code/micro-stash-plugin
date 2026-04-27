@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "stash",
+    "Description": "Clipboard for frequently used phrases, functions, and text fragments",
+    "Website": "https://github.com/BuriXon-code/micro-stash-plugin",
+    "Author": "Kamil BuriXon Burek",
+    "Tags": ["plugin"],
+    "License": "MIT",
+    "Versions": [
+      {
+        "Version": "1.0.0",
+        "Url": "https://github.com/BuriXon-code/micro-stash-plugin/raw/main/stash-1.0.0.zip",
+        "Require": {
+          "micro": ">=2.0.0"
+        }
+      }
+      }
+    ]
+  }
+]
