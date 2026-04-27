@@ -133,7 +133,7 @@ p> my shell snippet
 e> my shell snippet
 ```
 
-### `s>` — save a snippet
+### `s>` save a snippet
 
 Use `s>` to save the current selection as a new snippet.
 
